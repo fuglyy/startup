@@ -204,7 +204,6 @@ Branches **49,02 % (528/1077)**, Functions 77,43 % (278/359), Lines 81,84 % (208
 | T-54 | ЮKassa (негатив) | Платёж в ЮKassa ещё `pending` | Поддельный webhook «succeeded» | WX не начислены (статус перезапрашивается в API ЮKassa) | Пройден |
 | T-55 | ЮKassa (негатив) | ЮKassa сообщает сумму 1,00 ₽ вместо 49,00 | Webhook | Покупка `failed`, WX не начислены | Пройден |
 | T-56 | ЮKassa (негатив) | Платёж отменён / неизвестный id / мусор в теле | Webhook | `failed` без начисления / 400 / 400 | Пройден |
-
 | T-57 | FR-04 каталог | 4 активных/resolved рынка, 2 скрытых (paused, pending) | `GET /markets` без status | Только active+resolved (4), мета пагинации, у карточки title, prices, stats, category, tags, isFeatured, closesAt | Пройден |
 | T-58 | FR-04 фильтры | Те же рынки, разные категории / featured / тег | `status=paused / pending / resolved`, `categoryId`, `featured=true`, `tag=crypto` | Каждый фильтр возвращает только подходящие рынки | Пройден |
 | T-59 | FR-04 поиск | Рынки с отличимыми английскими словами в title/description | `GET /markets?search=Zimbabwe`, `search=hashrate`, `search=unobtaniumxyz` | 1 попадание / 1 попадание / пустой список | Пройден |
